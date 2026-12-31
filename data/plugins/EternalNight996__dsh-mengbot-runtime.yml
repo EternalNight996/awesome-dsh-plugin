@@ -1,0 +1,7 @@
+url: https://github.com/EternalNight996/dsh-mengbot-runtime
+name: EternalNight996/dsh-mengbot-runtime
+category: voice
+description:
+  en: "MengBot voice runtime for DeepSeek Harness: MengBot account sign-in, voice input, read-aloud, realtime calls with an inline call bar and a floating assistant, plus quick screenshot with annotations and screen recording."
+  zh: "MengBot 语音运行时：用 MengBot 账号登录，在 DeepSeek Harness 会话里使用语音输入、逐条朗读、实时通话（内联通话条 + 悬浮语音助手），并提供带标注的快捷截图与录屏。"
+icon: https://raw.githubusercontent.com/EternalNight996/dsh-mengbot-runtime/main/assets/icon.png
